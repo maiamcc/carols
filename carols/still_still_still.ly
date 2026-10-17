@@ -11,7 +11,7 @@
   lastupdated = "2019/Nov/17"
 }
 
-\version "2.14.2"
+\version "2.26.0"
 
 \include "header.ly"
 
@@ -151,13 +151,13 @@ verses = \markup{
       \alto
     >>}
 
-    \lyricsto "alto" \context Lyrics = "stanza-1" {
+    \context Lyrics = "stanza-1" \lyricsto "alto" {
       \set stanza = "1."
       \stanzaa }
-    \lyricsto "alto" \context Lyrics = "stanza-2" {
+    \context Lyrics = "stanza-2" \lyricsto "alto" {
       \set stanza = "2."
       \stanzab }
-    \lyricsto "alto" \context Lyrics = "stanza-3" {
+    \context Lyrics = "stanza-3" \lyricsto "alto" {
       \set stanza = "3."
       \stanzac }
 
@@ -172,7 +172,7 @@ verses = \markup{
     indent = 0.0\pt
     \context {
       \ChordNames
-      \override ChordName  #'style = #'american
+      \override ChordName.style = #'american
       chordChanges = ##t
     }
     \context {

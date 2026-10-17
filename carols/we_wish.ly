@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.26.0"
 \include "header.ly"
 \header {
   title = "We Wish You a Merry Christmas"
@@ -10,7 +10,7 @@ global = {
   \key aes \major
   \time 3/4
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/4)
+  \set Timing.beatBase = #1/4
 }
 
 sopMusic = \relative c' {
@@ -91,13 +91,10 @@ altoWordsIII = \lyricmode {
   so _ bring it right here.
 }
 altoWordsIV = \lyricmode {
-  \set stanza = #"4. "
 }
 altoWordsV = \lyricmode {
-  \set stanza = #"5. "
 }
 altoWordsVI = \lyricmode {
-  \set stanza = #"6. "
 }
 tenorMusic = \relative c {
   ees4 |

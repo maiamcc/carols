@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.26.0"
 \header {
   filename = "o_come_o_come.ly"
   enteredby = "Gordon Gilbert and Ben Kuhn"
@@ -74,7 +74,7 @@ alto = \context Voice = "alto" {
     d2. b4 |
     d d d g |
     g2. fis4 |
-    g2. |
+    g2.
 
     g4 |
     fis2. g4 |
@@ -104,7 +104,7 @@ tenor = \context Voice = "tenor" {
     fis2. g4 |
     fis fis g d' |
     e2( d4) c |
-    b2. |
+    b2.
 
     b4 |
     a2. e'4 |
@@ -134,7 +134,7 @@ bass = \context Voice = "bass" {
     d2. e4 |
     d b g b |
     c( a b) d |
-    g,2. |
+    g,2.
 
     g'4 |
     d2. e4 |
@@ -209,19 +209,19 @@ verses = \markup{
       \alto
     >>}
 
-    \lyricsto "sop" \context Lyrics = "stanza-1" {
+    \context Lyrics = "stanza-1" \lyricsto "sop" {
       \set stanza = "1."
       \stanzaa }
-    \lyricsto "sop" \context Lyrics = "stanza-2" {
+    \context Lyrics = "stanza-2" \lyricsto "sop" {
       \set stanza = "2."
       \stanzab }
-    \lyricsto "sop" \context Lyrics = "stanza-3" {
+    \context Lyrics = "stanza-3" \lyricsto "sop" {
       \set stanza = "3."
       \stanzac }
-    \lyricsto "sop" \context Lyrics = "stanza-4" {
+    \context Lyrics = "stanza-4" \lyricsto "sop" {
       \set stanza = "4."
       \stanzad }
-    %	\lyricsto "sop" \context Lyrics = "stanza-6" {
+    %	\context Lyrics = "stanza-6" \lyricsto "sop" {
     %		\set stanza = "6."
     %			\stanzaf }
     \context Staff = "lower"  { \clef "F"<<

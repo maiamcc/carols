@@ -18,7 +18,7 @@
   lastupdated = "2017/Dec/01"
 }
 
-\version "2.14.2"
+\version "2.26.0"
 
 \include "header.ly"
 
@@ -36,7 +36,7 @@ sop = \context Voice = "sop"    {
   aes'2 ees'4 aes' bes'2 ees'
   c''4 bes' c'' des'' c''2 bes'4 \parenthesize aes'
   \normalsize
-  aes'2 g'4 f' \slurDashed g'( aes') bes'( c'') \slurSolid g'2( f'4.) ees'8 ees'1
+  \break aes'2 g'4 f' \slurDashed g'( aes') bes'( c'') \slurSolid g'2( f'4.) ees'8 ees'1
   ees''2 des''4 c'' des''2 c'' bes'4 c'' aes' bes' g'4.( f'8) ees'4
   ^ \markup{ \large \italic Refrain }
   aes'4 aes' g' aes' bes' aes'2 ees'4
@@ -160,19 +160,19 @@ stanzaf = \lyricmode {
       \alto
     >>}
 
-    \lyricsto "sop" \context Lyrics = "stanza-l" {
+    \context Lyrics = "stanza-l" \lyricsto "sop" {
       \set stanza = "Latin."
       \latin }
-    \lyricsto "sop" \context Lyrics = "stanza-1" {
+    \context Lyrics = "stanza-1" \lyricsto "sop" {
       \set stanza = "1."
       \stanzaa }
-    \lyricsto "sop" \context Lyrics = "stanza-3" {
+    \context Lyrics = "stanza-3" \lyricsto "sop" {
       \set stanza = "2."
       \stanzac }
-    \lyricsto "sop" \context Lyrics = "stanza-5" {
+    \context Lyrics = "stanza-5" \lyricsto "sop" {
       \set stanza = "3."
       \stanzae }
-                                %	\lyricsto "sop" \context Lyrics = "stanza-6" {
+                                %	\context Lyrics = "stanza-6" \lyricsto "sop" {
                                 %		\set stanza = "6."
                                 %			\stanzaf }
     \context Staff = "lower"  { \clef "F"<<

@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.26.0"
 \include "header.ly"
 \header {
   title = "The Wexford Carol"
@@ -14,7 +14,7 @@ global = {
   \slurSolid
   #(set-global-staff-size 12)
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/4)
+  \set Timing.beatBase = #1/4
 }
 
 sopMusic = \relative c' {
@@ -22,19 +22,19 @@ sopMusic = \relative c' {
   g8 g16( fis) g4. a8 |
   b c d4 b8\rest d |
   c b g( d4) e8 |
-  f g f4 \bar""
+  f g f4 \bar"" \break
 
   b8\rest d, |
   g g16( fis) g4. a8 |
   b c d4 b8\rest b |
   c d b( g4) a8 |
-  g g g4 \bar""
+  g g g4 \bar"" \break
 
   b8\rest g |
   g8 f' d( c4) a8 |
   bes c bes4. d16( c) |
-  \times 2/3 {bes8( a) g} g( d4) e8 |
-  f g f4 \bar""
+  \tuplet 3/2 {bes8( a) g} g( d4) e8 |
+  f g f4 \bar"" \break
 
   b8\rest d, |
   g8 g16( fis) g4. a8 |
@@ -141,7 +141,7 @@ tenorMusic = \relative c {
   s8 g |
   g c b( a4) c8 |
   d8 a f?4. g8 |
-  \times 2/3 {g( a) bes} bes( a) bes( c) |
+  \tuplet 3/2 {g( a) bes} bes( a) bes( c) |
   a c a4
 
   r8 d, |

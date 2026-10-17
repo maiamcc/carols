@@ -8,7 +8,7 @@
   lastupdated = "2017/Nov/29"
 }
 
-\version "2.14.2"
+\version "2.26.0"
 
 \include "header.ly"
 
@@ -17,7 +17,7 @@ global= {
   \key d \major
   \time 4/4
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/4)
+  \set Timing.beatBase = #1/4
 }
 
 sop = \context Voice = "sop" \relative c' {
@@ -137,7 +137,7 @@ stanzaa = \lyricmode {
         \alto
       >>}
 
-      \lyricsto "sop" \context Lyrics = "stanza-1" {
+      \context Lyrics = "stanza-1" \lyricsto "sop" {
         \stanzaa }
       \context Staff = "lower"  { \clef "F"<<
         \global

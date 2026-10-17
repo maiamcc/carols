@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.26.0"
 \include "header.ly"
 
 \header {
@@ -28,12 +28,12 @@ sopMusic = \relative c' {
   a4. \bar "||"
 
   \time 2/2
-  \partial 2 gis4 a |
+  \partial 2 gis4 a | \break
   b2 e4 cis |
   b2 gis4 a |
   b b e cis |
   b2 gis4 a |
-  b2 cis4 gis |
+  b2 cis4 gis | \break
 
   \slurSolid a( fis) e dis |
   e4.( fis8) gis4 e |
