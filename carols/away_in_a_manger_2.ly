@@ -10,7 +10,7 @@
   lastupdated = "2017/Dec/01"
 }
 
-\version "2.14.2"
+\version "2.26.0"
 \include "header.ly"
 
 global= {
@@ -18,7 +18,7 @@ global= {
   \time 3/4
   \key a \minor
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/4)
+  \set Timing.beatBase = #1/4
 }
 
 sop = \context Voice = "sop" \relative c' {
@@ -99,13 +99,13 @@ stanzac = \lyricmode {
       \alto
     >>}
 
-    \lyricsto "sop" \context Lyrics = "stanza-1" {
+    \context Lyrics = "stanza-1" \lyricsto "sop" {
       \set stanza = "1."
       \stanzaa }
-    \lyricsto "sop" \context Lyrics = "stanza-2" {
+    \context Lyrics = "stanza-2" \lyricsto "sop" {
       \set stanza = "2."
       \stanzab }
-    \lyricsto "sop" \context Lyrics = "stanza-3" {
+    \context Lyrics = "stanza-3" \lyricsto "sop" {
       \set stanza = "3."
       \stanzac }
 

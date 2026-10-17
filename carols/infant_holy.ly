@@ -8,7 +8,7 @@
   lastupdated = "2021/Nov/17"
 }
 
-\version "2.14.2"
+\version "2.26.0"
 \include "header.ly"
 
 global= {
@@ -16,7 +16,7 @@ global= {
   \time 3/4
   \key g \major
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/4)
+  \set Timing.beatBase = #1/4
 }
 
 sop = \context Voice = "sop" \relative c' {
@@ -107,13 +107,12 @@ stanzab = \lyricmode {
       \alto
     >>}
 
-    \lyricsto "sop" \context Lyrics = "stanza-1" \with {
-        \override VerticalAxisGroup.
-        nonstaff-relatedstaff-spacing.padding = #1.2
-    } {
+    \context Lyrics = "stanza-1" \with {
+        \override VerticalAxisGroup.nonstaff-relatedstaff-spacing.padding = #1.2
+    } \lyricsto "sop" {
       \set stanza = "1."
       \stanzaa }
-    \lyricsto "sop" \context Lyrics = "stanza-2" {
+    \context Lyrics = "stanza-2" \lyricsto "sop" {
       \set stanza = "2."
       \stanzab }
 

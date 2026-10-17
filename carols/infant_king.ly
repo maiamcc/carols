@@ -10,7 +10,7 @@
   lastupdated = "2021/Nov/15"
 }
 
-\version "2.14.2"
+\version "2.26.0"
 
 \include "header.ly"
 
@@ -174,24 +174,23 @@ wordsTop = \lyricmode {
       \alto
     >>}
 
-    \lyricsto "sop" \context Lyrics = "top" \with {
+    \context Lyrics = "top" \with {
       alignAboveContext = "upper"
-      \override VerticalAxisGroup.
-        nonstaff-relatedstaff-spacing.padding = #0.5
-    } { \wordsTop }
+      \override VerticalAxisGroup.nonstaff-relatedstaff-spacing.padding = #0.5
+    } \lyricsto "sop" { \wordsTop }
 
-    \lyricsto "alto" \context Lyrics = "stanza-1" {
+    \context Lyrics = "stanza-1" \lyricsto "alto" {
       \stanzaa }
-    \lyricsto "alto" \context Lyrics = "stanza-2" {
+    \context Lyrics = "stanza-2" \lyricsto "alto" {
       \stanzab }
-    % \lyricsto "alto" \context Lyrics = "stanza-3" {
+    % \context Lyrics = "stanza-3" \lyricsto "alto" {
     %   \stanzac }
-  	\lyricsto "alto" \context Lyrics = "stanza-4" {
+  	\context Lyrics = "stanza-4" \lyricsto "alto" {
   			\stanzad }
-                                %	\lyricsto "sop" \context Lyrics = "stanza-5" {
+                                %	\context Lyrics = "stanza-5" \lyricsto "sop" {
                                 %		\set stanza = "5."
                                 %			\stanzae }
-                                %	\lyricsto "sop" \context Lyrics = "stanza-6" {
+                                %	\context Lyrics = "stanza-6" \lyricsto "sop" {
                                 %		\set stanza = "6."
                                 %			\stanzaf }
     \context Staff = "lower"  { \clef "F"<<

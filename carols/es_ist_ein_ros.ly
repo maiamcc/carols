@@ -20,7 +20,7 @@
   lastupdated = "2017/Nov/28"
 }
 
-\version "2.14.2"
+\version "2.26.0"
 
 \include "header.ly"
 
@@ -178,13 +178,13 @@ verses = \markup{
       \alto
     >>}
 
-    \lyricsto "sop" \context Lyrics = "stanza-1" {
+    \context Lyrics = "stanza-1" \lyricsto "sop" {
       \set stanza = "1."
       \stanzaa }
-    \lyricsto "sop" \context Lyrics = "stanza-2" {
+    \context Lyrics = "stanza-2" \lyricsto "sop" {
       \set stanza = "2."
       \stanzab }
-    \lyricsto "sop" \context Lyrics = "stanza-3" {
+    \context Lyrics = "stanza-3" \lyricsto "sop" {
       \set stanza = "3."
       \stanzac }
 
@@ -193,18 +193,18 @@ verses = \markup{
       \tenor
       \bass
     >>}
-    % \lyricsto "bass" \context Lyrics = "bass-a" {
+    % \context Lyrics = "bass-a" \lyricsto "bass" {
       % \bassWordsa }
-    % \lyricsto "bass" \context Lyrics = "bass-b" {
+    % \context Lyrics = "bass-b" \lyricsto "bass" {
       % \bassWordsb }
-    % \lyricsto "bass" \context Lyrics = "bass-c" {
+    % \context Lyrics = "bass-c" \lyricsto "bass" {
       % \bassWordsc }
   >>
   \layout {
     indent = 0.0\pt
     \context {
       \ChordNames
-      \override ChordName  #'style = #'american
+      \override ChordName.style = #'american
       chordChanges = ##t
     }
     \context {

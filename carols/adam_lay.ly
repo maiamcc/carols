@@ -8,7 +8,7 @@
   lastupdated = "2019/Dec/10"
 }
 
-\version "2.14.2"
+\version "2.26.0"
 
 \include "header.ly"
 
@@ -25,7 +25,7 @@ global= {
   \time 3/4
   \key b \minor
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/4)
+  \set Timing.beatBase = #1/4
 }
 
 sop = \context Voice = "sop" \relative c'' {
@@ -156,7 +156,7 @@ wordsBottom = \lyricmode {
       \alto
     >>}
 
-	\lyricsto "sop" \context Lyrics = "top" \with { alignAboveContext = "upper" } {
+	\context Lyrics = "top" \with { alignAboveContext = "upper" } \lyricsto "sop" {
       \wordsTop }
 
     \context Staff = "lower"  { \clef "F"<<
@@ -165,10 +165,10 @@ wordsBottom = \lyricmode {
       \bass
     >>}
 
-    \lyricsto "tenor" \context Lyrics = "mid" \with { alignAboveContext = "lower" } {
+    \context Lyrics = "mid" \with { alignAboveContext = "lower" } \lyricsto "tenor" {
       \wordsCenter }
 
-    \lyricsto "bass" \context Lyrics = "bottom" {
+    \context Lyrics = "bottom" \lyricsto "bass" {
       \wordsBottom
     }
   >>

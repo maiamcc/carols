@@ -15,7 +15,7 @@
   lastupdated = "2012/Dec/23"
 }
 
-\version "2.14.2"
+\version "2.26.0"
 
 \include "header.ly"
 
@@ -31,11 +31,11 @@ sop = \context Voice = "sop"    {
   \voiceOne
   \relative c' {
 	e4 cis'2 gis4 b( a) fis e2 fis4 e2
-	e4 fis( gis) a a( b) cis b2. ~ b2
+	e4 fis( gis) a a( b) cis \break b2. ~ b2
 	e,4 cis'2 gis4 b( a) fis e2 fis4 e2
-	e4 fis2 fis4 gis( fis) e a2. ~ a2
+	e4 fis2 fis4 gis( fis) e \break a2. ~ a2
 	cis4 cis2 cis,4 cis( dis) eis fis2 gis4 a2
-	cis4 b( a) gis fis( gis) fis e2. ~ e2
+	cis4 b( a) gis fis( gis) fis \break e2. ~ e2
 	e4 cis'2 gis4 b( a) fis e2 fis4 e2
 	e4 fis2 fis4 gis( fis) e a2. ~ a2 \bar "|."
   }}
@@ -142,22 +142,22 @@ stanzaf = \lyricmode {
       \alto
     >>}
 
-    \lyricsto "sop" \context Lyrics = "stanza-1" {
+    \context Lyrics = "stanza-1" \lyricsto "sop" {
       \set stanza = "1."
       \stanzaa }
-    \lyricsto "sop" \context Lyrics = "stanza-2" {
+    \context Lyrics = "stanza-2" \lyricsto "sop" {
       \set stanza = "2."
       \stanzab }
-    \lyricsto "sop" \context Lyrics = "stanza-3" {
+    \context Lyrics = "stanza-3" \lyricsto "sop" {
       \set stanza = "3."
       \stanzac }
-    \lyricsto "sop" \context Lyrics = "stanza-4" {
+    \context Lyrics = "stanza-4" \lyricsto "sop" {
       \set stanza = "4."
         \stanzad }
-                                %	\lyricsto "sop" \context Lyrics = "stanza-5" {
+                                %	\context Lyrics = "stanza-5" \lyricsto "sop" {
                                 %		\set stanza = "5."
                                 %			\stanzae }
-                                %	\lyricsto "sop" \context Lyrics = "stanza-6" {
+                                %	\context Lyrics = "stanza-6" \lyricsto "sop" {
                                 %		\set stanza = "6."
                                 %			\stanzaf }
     \context Staff = "lower"  { \clef "F"<<

@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.26.0"
 \include "header.ly"
 \header {
   title = "Deck the Halls"
@@ -15,17 +15,17 @@ sopMusic = \relative c'' {
   c4.-> bes8 a4 g |
   f g a f |
   g8 a bes g a4. g8 |
-  f4 e f2 |
+  f4 e f2 | \break
 
   c'4.-> bes8 a4 g |
   f g a f |
   g8 a bes g a4. g8 |
-  f4 e f2 |
+  f4 e f2 | \break
 
   g4.-> a8 bes4 g |
   a4.-> bes8 c4 g |
   a8 b c4 d8 e f4 |
-  e d c2 |
+  e d c2 | \break
 
   c4.-> bes8 a4 g |
   f g a f |

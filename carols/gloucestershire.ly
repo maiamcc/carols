@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.26.0"
 \include "header.ly"
 \header {
   title = "Gloucestershire Wassail"
