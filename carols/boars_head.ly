@@ -17,14 +17,13 @@ sopMusic = \relative c'' {
   \partial 4 g4 |
   \slurDotted c4( c) c4( c8) c8 |
   b4 c g4 \parenthesize e8\noBeam e |
-
   f4 f a4. f8 |
-  g4. g8 c4 \bar""\break g8\noBeam( g) |
-  c4 c8\noBeam( c) c4 c |
+  g4. g8 c4 g8\noBeam( g) |
 
-  b c g4. e8 |
+  c4 c8\noBeam( c) c4 \slurDotted c8( c) |
+  b4 c g4. e8 |
   f4 f a4. f8 |
-  g4. g8 c2 | \break
+  g4. g8 c2 |
 
   \repeat volta 2 {
     c4. c8 b4 b |
@@ -41,14 +40,13 @@ altoMusic = \relative c' {
   e4 |
   \slurDotted e( e) e4( e8) e8 |
   g4 g e4 e8\noBeam e |
-
-  f4 f f4. c8 |
+  f4 f f4. c8 | \break
   \slurSolid f8[ e] d4 e \slurDotted e8\noBeam( e) |
-  e4 e8\noBeam( e) e4 e |
 
-  g g e4. e8 |
+  e4 e8\noBeam( e) e4 \slurDotted e8( e) | \break
+  g4 g e4. e8 |
   f4 f f4. c8 |
-  \slurSolid f[ e] d4 e2 |
+  \slurSolid f[ e] d4 e2 |  \break
 
   e4. e8 d4 d |
   e e d2 |
@@ -61,7 +59,7 @@ altoWords = {
     \set ignoreMelismata = ##t
     The boar’s _ head _ in hand bear I "" Be -- decked with bays and rose -- ma -- ry;
     \set associatedVoice = "basses"
-    And I pray you my mas -- ters mer -- ry be;
+    And I pray you my mas -- ters "" mer -- ry be;
     \lyricItal Quot _ es -- tis _ in con -- vi -- vi -- o. \lyricNormal
   }
   \lyricmode {
@@ -81,7 +79,7 @@ altoWordsII = {
     \set ignoreMelismata = ##t
     The boar’s _ head as I un -- der -- stand Is the rar -- est dish in all this land,
     \set associatedVoice = "basses"
-    Which is thus be -- _ decked with_a gay gar -- land,
+    Which is thus be -- _ decked with a gay gar -- land,
     Let _ us
     \lyricItal ser -- _ vi -- re can -- ti -- co. \lyricNormal
   }
@@ -92,7 +90,7 @@ altoWordsIII = \lyricmode {
   Our stew -- ard hath _ pro -- vid -- ed this
   "" In hon -- or of the King of bliss,
   \set associatedVoice = "basses"
-  Which _ on this __ _ day to_be serv -- ed is,
+  Which _ on this __ _ day to be serv -- ed is,
   \lyricItal In _ Re -- gi -- _ nen -- si a -- tri -- o. \lyricNormal
 }
 altoWordsIV = \lyricmode {
@@ -105,12 +103,11 @@ tenorMusic = \relative c' {
   c4 |
   \slurDotted g( g) g4( g8) g8 |
   d'4 e c4 c8\noBeam c |
-
   c4 c c4. a8 |
   c4 b c c8\noBeam( c) |
-  g4 g8\noBeam( g) g4 g |
 
-  d' e c4. c8 |
+  g4 g8\noBeam( g) g4 \slurDotted g8( g) |
+  d'4 e c4. c8 |
   c4 c c4. a8 |
   c4 b c2 |
 
@@ -127,12 +124,11 @@ bassMusic = \relative c {
   c4 |
   \slurDotted c( c) c4( c8) c8 |
   g'4 c, c4 c'8\noBeam( bes) |
-
   a4 \slurSolid a8[ g] f4. f8 |
   g4 g c, \slurDotted c8\noBeam( c) |
-  c4 c8\noBeam( c) c4 c |
 
-  g' c, c'4 c8[ bes] |
+  c4 c8\noBeam( c) c4 \slurDotted c8( c) |
+  g'4 c, c'4 c8[ bes] |
   a4 \slurSolid a8[ g] f4 f |
   g4 g c,2 |
 
