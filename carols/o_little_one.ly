@@ -1,4 +1,4 @@
-\version "2.22.2"
+\version "2.26.0"
 \include "header.ly"
 
 \header {
@@ -16,7 +16,7 @@ global = {
   \key g \major
   \time 3/4
   \set Timing.beamExceptions = #'()
-  \set Timing.baseMoment = #(ly:make-moment 1/4)
+  \set Timing.beatBase = #1/4
 }
 
 sopMusic = \relative c'' {

@@ -1,5 +1,5 @@
 
-\version "2.14.0"
+\version "2.26.0"
 \header {
   filename = "in_the_bleak.ly"
   enteredby = "Gordon Gilbert and Ben Kuhn"
@@ -38,12 +38,12 @@ sop = \context Voice = "sop" \relative c''   {
   a4. bes8 c4 a |
   g4.( g8) f2 |
   g4( a) g4. f8 |
-  f2. \parenthesize f4 |
+  f2. \parenthesize f4 | \break
 
   bes4. a8 bes4( c) |
   d( d) a( a) |
   c( a) g( f) |
-  e2. \parenthesize a4 |
+  e2. \parenthesize a4 | \break
 
   a4.( bes8) c4 a |
   g2 f |
@@ -186,16 +186,16 @@ stanzad = \lyricmode {
       \alto
     >>}
 
-    \lyricsto "sop" \context Lyrics = "stanza-1" {
+    \context Lyrics = "stanza-1" \lyricsto "sop" {
       \set stanza = "1."
       \stanzaa }
-    \lyricsto "sop" \context Lyrics = "stanza-2" {
+    \context Lyrics = "stanza-2" \lyricsto "sop" {
       \set stanza = "2."
       \stanzab }
-    \lyricsto "sop" \context Lyrics = "stanza-3" {
+    \context Lyrics = "stanza-3" \lyricsto "sop" {
       \set stanza = "3."
       \stanzac }
-    \lyricsto "sop" \context Lyrics = "stanza-4" {
+    \context Lyrics = "stanza-4" \lyricsto "sop" {
       \set stanza = "4."
       \stanzad }
     \context Staff = "lower"  { \clef "F"<<
