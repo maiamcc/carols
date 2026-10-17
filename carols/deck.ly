@@ -1,7 +1,7 @@
 \version "2.14.2"
 \include "header.ly"
 \header {
-  title = "Deck the Hall"
+  title = "Deck the Halls"
   poet = "Traditional"
   composer = "16th Century Welsh Tune"
 }
@@ -59,7 +59,7 @@ altoMusic = \relative c' {
 }
 altoWords = \lyricmode {
   \set stanza = #"1. "
-  Deck the hall with boughs of hol -- ly, Fa la la la la, la la la la.
+  Deck the halls with boughs of hol -- ly, Fa la la la la, la la la la.
   ’Tis the sea -- son to be jol -- ly, Fa la la la la, la la la la.
   Don we now our gay ap -- par -- el; Fa la la, la la la, la la la.
   Troll the an -- cient Yule -- tide car -- ol, Fa la la la la, la la la la.
