@@ -15,7 +15,7 @@
   index_as = "While Shepherds Watched their Flocks!Sherburne"
 }
 
-\version "2.14.2"
+\version "2.26.0"
 
 \include "header.ly"
 
@@ -31,8 +31,8 @@ sop = \context Voice = "sop"    {
     a2 a4 fis4 | g8( a) b( cis) d4 d | d2. d4 | cis a b a | a2.
     \repeat volta 2 {
       r4 |
-      r1 | r1 | r2. a4 | d d fis d | b b b a | b2. b4 | b b b a8( g) | a2. a4 | fis fis fis2 |
-      r2. fis4 | a a a a | b b b d | e2. cis4 |
+      r1 | \break r1 | r2. a4 | d d fis d | b b b a | \break b2. b4 | b b b a8( g) | a2. a4 | fis fis fis2 |
+      r2. fis4 | \break a a a a | b b b d | e2. cis4 |
     }
     \alternative {
       { d4 d d2 ~ | d2. }
@@ -69,9 +69,9 @@ tenor = \context Voice = "tenor"   {
     \alternative {
       { a a a2 ~ |
         % make LY happy w/ partial measure
-        \set Timing.measureLength = #(ly:make-moment 3 4)
+        \set Timing.measureLength = #3/4
         a2.
-        \set Timing.measureLength = #(ly:make-moment 4 4)
+        \set Timing.measureLength = #4/4
       }
       { a4 a a2 ~ | a1 \bar "|." }
     }
@@ -166,12 +166,12 @@ tenorb = {
       \global
       \sop
     >>}
-    \lyricsto "sop" \context Lyrics = "sop-1" {
+    \context Lyrics = "sop-1" \lyricsto "sop" {
       \set stanza = "1."
       \stanzaa
       \sopa
     }
-    \lyricsto "sop" \context Lyrics = "sop-2" {
+    \context Lyrics = "sop-2" \lyricsto "sop" {
       \filler
       \sopb
     }
@@ -180,11 +180,11 @@ tenorb = {
       \global
       \alto
     >>}
-    \lyricsto "alto" \context Lyrics = "alto-1" {
+    \context Lyrics = "alto-1" \lyricsto "alto" {
       \filler
       \altoa
     }
-    \lyricsto "alto" \context Lyrics = "alto-2" {
+    \context Lyrics = "alto-2" \lyricsto "alto" {
       \filler
       \altob
     }
@@ -193,11 +193,11 @@ tenorb = {
       \global
       \tenor
     >>}
-    \lyricsto "tenor" \context Lyrics = "tenor-1" {
+    \context Lyrics = "tenor-1" \lyricsto "tenor" {
       \filler
       \tenora
     }
-    \lyricsto "tenor" \context Lyrics = "tenor-2" {
+    \context Lyrics = "tenor-2" \lyricsto "tenor" {
       \set stanza = "1."
       \stanzab
       \tenorb
@@ -207,11 +207,11 @@ tenorb = {
       \global
       \bass
     >>}
-    \lyricsto "bass" \context Lyrics = "bass-1" {
+    \context Lyrics = "bass-1" \lyricsto "bass" {
       \filler
       \bassa
     }
-    \lyricsto "bass" \context Lyrics = "bass-2" {
+    \context Lyrics = "bass-2" \lyricsto "bass" {
       \filler
       \bassb
     }
@@ -221,7 +221,7 @@ tenorb = {
     indent = 0.0\pt
     \context {
       \ChordNames
-      \override ChordName  #'style = #'american
+      \override ChordName.style = #'american
       chordChanges = ##t
     }
   }

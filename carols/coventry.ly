@@ -99,7 +99,6 @@ altoWordsIII = \lyricmode {
 }
 altoWordsIV = \lyricmode {
   \repeat unfold 2 { \skip 1 }
-  \set stanza = #"4. "
 
 }
 

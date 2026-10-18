@@ -1,4 +1,4 @@
-﻿\version "2.14.2"
+﻿\version "2.26.0"
 \include "header.ly"
 \header {
   title = "Watchman, Tell Us of the Night"
@@ -95,15 +95,12 @@ altoWordsIII = \lyricmode {
   Lo! the Son of God is come!
 }
 altoWordsIV = \lyricmode {
-  \set stanza = #"4. "
   \set ignoreMelismata = ##t
 }
 altoWordsV = \lyricmode {
-  \set stanza = #"5. "
   \set ignoreMelismata = ##t
 }
 altoWordsVI = \lyricmode {
-  \set stanza = #"6. "
   \set ignoreMelismata = ##t
 }
 tenorMusic = \relative c {
@@ -191,8 +188,8 @@ pianoLH = \relative c' {
   \layout {
     \context {
       \Score
-      \override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 4)
-      \override SpacingSpanner #'common-shortest-duration = #(ly:make-moment 1 4)
+      \override SpacingSpanner.base-shortest-duration = \musicLength 4
+      \override SpacingSpanner.common-shortest-duration = \musicLength 4
     }
   }
 }

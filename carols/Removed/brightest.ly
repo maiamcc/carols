@@ -18,7 +18,7 @@
   index_as = "Star in the East"
 }
 
-\version "2.14.2"
+\version "2.26.0"
 
 \include "header.ly"
 
@@ -34,13 +34,13 @@ sop = \context Voice = "sop"    {
   \stemNeutral
   \sacredHarpHeadsMinor
   a'2 e''4 e'' e''2 a'4 a' c''2 c''4 e'' b' (a') b'2
-  d''2 c''4 d'' e''2 e''4 f'' e''2 b'4 b' a'1
+  d''2 c''4 d'' e''2 e''4 f'' \break e''2 b'4 b' a'1
   a'2 e''4 e'' e''2 a'4 a' c''2 c''4 e'' b' (a') b'2
-  d''2 c''4 d'' e''2 e''4 f'' e''2 b'4 b' a'1
+  \break d''2 c''4 d'' e''2 e''4 f'' e''2 b'4 b' a'1
 
-  e''2 c''4 a' b'2 g'4 g' d''4. (e''8) d''4 b' e''2 e''
+  e''2 c''4 a' b'2 g'4 g' \break d''4. (e''8) d''4 b' e''2 e''
   d''2 c''4 a' b'2 g'4 b'4 d''2 d''4 f'' e''1
-  a'2 c''4 c'' d''2 e''4 e'' c''2 c''4 a' g' (a') b'2
+  a'2 c''4 c'' \break d''2 e''4 e'' c''2 c''4 a' g' (a') b'2
   a' c''4 d'' e''2 e''4 f'' e''2 b'4 b' a'1
   \bar "|."
 }
@@ -135,10 +135,10 @@ stanzaf = \lyricmode {
       \sop
     >>}
 
-    \lyricsto "sop" \context Lyrics = "stanza-1" {
+    \context Lyrics = "stanza-1" \lyricsto "sop" {
       \set stanza = "1."
       \stanzaa }
-    \lyricsto "sop" \context Lyrics = "stanza-2" {
+    \context Lyrics = "stanza-2" \lyricsto "sop" {
       \set stanza = "2."
       \stanzab }
 
@@ -147,10 +147,10 @@ stanzaf = \lyricmode {
       \alto
     >>}
 
-    \lyricsto "sop" \context Lyrics = "stanza-3" {
+    \context Lyrics = "stanza-3" \lyricsto "sop" {
       \set stanza = "3."
       \stanzac }
-    \lyricsto "sop" \context Lyrics = "stanza-4" {
+    \context Lyrics = "stanza-4" \lyricsto "sop" {
       \set stanza = "4."
       \stanzad }
 
@@ -164,7 +164,7 @@ stanzaf = \lyricmode {
     indent = 0.0\pt
     \context {
       \ChordNames
-      \override ChordName  #'style = #'american
+      \override ChordName.style = #'american
       chordChanges = ##t
     }
   }

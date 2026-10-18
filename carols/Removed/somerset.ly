@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.26.0"
 \include "header.ly"
 \header {
   title = "Somerset Wassail"
@@ -16,10 +16,10 @@ global = {
 sopMusic = \transpose c f { \relative c' {
   \partial 4 c4 |
   c( a') g f | e2 d4 c | c( d) e f | g2. c,4 |
-  c( a') g f | e2 d4 c | c( d) e f | g2. g4 |
+  c( a') g f | e2 d4 c | \break c( d) e f | g2. g4 |
   a( f) bes a | g2 e4 e | f e d e | f2 e4 f |
-  g( c) a f | g2 e4 e | d c e d | c2 g4 g |
-  c2 d | g, g4 g | c2 d4( e) | f2 e4 f |
+  \break g( c) a f | g2 e4 e | d c e d | c2 g4 g |
+  c2 d | g, g4 g | \break c2 d4( e) | f2 e4 f |
   g( c) a f | g2 e4 e | d c e( d) | c1 |
 }}
 sopWords = \lyricmode {
@@ -47,13 +47,10 @@ altoWords = \lyricmode {
   And it's joy be to you and a jol -- ly was -- sail!
 }
 altoWordsII = {
-  \set stanza = "2."
   \lyricmode {
   }
 }
 altoWordsIII = \lyricmode {
-  \set stanza = #"3."
-  \set stanza = #"  6."
 }
 
 verses = \markup { \fill-line {

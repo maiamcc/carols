@@ -1,5 +1,5 @@
 
-\version "2.14.0"
+\version "2.26.0"
 \header {
   filename = "cherry_tree.ly"
   enteredby = "Maia McCormick"
@@ -168,25 +168,25 @@ stanzag = \lyricmode {
       \alto
     >>}
 
-    \lyricsto "sop" \context Lyrics = "stanza-1" {
+    \context Lyrics = "stanza-1" \lyricsto "sop" {
       \set stanza = "1."
       \stanzaa }
-    \lyricsto "sop" \context Lyrics = "stanza-2" {
+    \context Lyrics = "stanza-2" \lyricsto "sop" {
       \set stanza = "2."
       \stanzab }
-    \lyricsto "sop" \context Lyrics = "stanza-3" {
+    \context Lyrics = "stanza-3" \lyricsto "sop" {
       \set stanza = "3."
       \stanzac }
-    \lyricsto "sop" \context Lyrics = "stanza-4" {
+    \context Lyrics = "stanza-4" \lyricsto "sop" {
       \set stanza = "4."
       \stanzad }
-    \lyricsto "sop" \context Lyrics = "stanza-5" {
+    \context Lyrics = "stanza-5" \lyricsto "sop" {
       \set stanza = "5."
       \stanzae }
-    \lyricsto "sop" \context Lyrics = "stanza-6" {
+    \context Lyrics = "stanza-6" \lyricsto "sop" {
       \set stanza = "6."
       \stanzaf }
-    \lyricsto "sop" \context Lyrics = "stanza-7" {
+    \context Lyrics = "stanza-7" \lyricsto "sop" {
       \set stanza = "7."
       \stanzag }
     \context Staff = "lower"  { \clef "F"<<

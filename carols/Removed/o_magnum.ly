@@ -1,4 +1,4 @@
-\version "2.18.0"
+\version "2.26.0"
 
 #(set-default-paper-size "a4")
 #(set-global-staff-size 16.2)
@@ -91,7 +91,7 @@ cantus = {
 	bes'8 a' g'2 fis'4 |
 	\once \override TextScript.X-offset = #-3.7
         \once \override TextScript.padding = #1
-        s4*0^\markup{\musicglyph #"timesig.mensural34" \smaller \smaller \column { 3 \raise #1 2} \hspace #.7 \musicglyph #"noteheads.sM1mensural" }
+        s4*0^\markup{\musicglyph "timesig.mensural34" \smaller \smaller \column { 3 \raise #1 2} \hspace #.7 \musicglyph "noteheads.sM1mensural" }
 	g'2 bes'4 |
 	a'2 fis'4 |
 %55
@@ -111,7 +111,7 @@ cantus = {
 	bes' d''2 |
 	\once \override TextScript.X-offset = #-3.8
         \once \override TextScript.padding = #1
-        s4*0^\markup{\raise #.5 \musicglyph #"timesig.mensural22"}
+        s4*0^\markup{\raise #.5 \musicglyph "timesig.mensural22"}
 	d''1 |
 	r4 d'' d''8 c'' bes' a' |
 	g'4 c''4. bes'8 a' g' |

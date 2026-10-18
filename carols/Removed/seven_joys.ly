@@ -1,4 +1,4 @@
-﻿\version "2.14.2"
+﻿\version "2.26.0"
 \include "header.ly"
 \header {
   title = "The Seven Joys of Mary"
@@ -24,7 +24,7 @@ sopMusic = \relative c' {
   g4.~ g4 d8 |
 
   g4 g8 g4 a8 |
-  b4 a8 g4 | \bar"" \break \small g8 |
+  b4 a8 g4 \bar"" \break \small g8 |
   \normalsize \slurDotted
   a8( a) a8 fis8[ e] fis |
   g4.~ g4 \bar "||"
@@ -56,11 +56,11 @@ altoMusic = \relative c' {
   d4 fis8 g4 \small g8 |
   \normalsize \slurDotted
   e8( e) e8 d4 d8 |
-  d4.~ d4 |
+  d4.~ d4
 
   e8 |
   d8( d) d8 d4 cis8 |
-  d4 |
+  d4
 
   \slurSolid
   d8 e4 fis8 |
@@ -158,11 +158,11 @@ tenorMusic = \relative c' {
   g4 c8 b4 \small b8 |
   \normalsize \slurDotted
   c8( c) c8 a4 a8 |
-  b4.~ b4 |
+  b4.~ b4
 
   b8_\f |
   a8( a) a8 a4 g8 |
-  fis4 |
+  fis4
 
   \slurSolid
   g8 g4 d'8 |
@@ -189,11 +189,11 @@ bassMusic = \relative c {
   g4 d8 e4 \small e8 |
   \normalsize \slurDotted
   c8( c) c8 d4 d8 |
-  g4.~ g4 |
+  g4.~ g4
 
   e8 |
   fis8( fis) fis8 fis4 e8 |
-  d4 |
+  d4
 
   \slurSolid
   g8 c,4 d8 |
@@ -237,12 +237,12 @@ bassWords = \lyricmode {
   \layout {
     \context {
       \Score
-      %\override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 8)
-      %\override SpacingSpanner #'common-shortest-duration = #(ly:make-moment 1 4)
+      %\override SpacingSpanner.base-shortest-duration = \musicLength 8
+      %\override SpacingSpanner.common-shortest-duration = \musicLength 4
     }
     \context {
       % Remove all empty staves
-      % \Staff \RemoveEmptyStaves \override VerticalAxisGroup #'remove-first = ##t
+      % \Staff \RemoveEmptyStaves \override VerticalAxisGroup.remove-first = ##t
     }
     \context {
       \Lyrics

@@ -1,4 +1,4 @@
-\version "2.18.0"
+\version "2.26.0"
 \include "header.ly"
 
 #(set-default-paper-size "a4")
@@ -6,7 +6,7 @@
 #(ly:set-option 'point-and-click #f)
 
 ss=\once \set suggestAccidentals = ##t
-mt=#(define-music-function (parser location offset) (number?) % move lyric text
+mt=#(define-music-function (offset) (number?) % move lyric text
       #{ \once \override LyricText.X-offset = -$offset #})
 
 \header {
