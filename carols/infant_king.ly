@@ -82,7 +82,7 @@ bass = \context Voice = "bass"   {
   \relative c {
     \voiceTwo
     f8 f f f4. |
-    e8 f d c4 bes8 | a4 d16( e) f8 c a |
+    e8 f d c4 bes8 | a4 d16( e) f8( c) a |
     d bes c f4. |
 
     % Hush, do not wake...

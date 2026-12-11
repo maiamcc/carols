@@ -55,7 +55,7 @@ tenor = \context Voice = "tenor" \relative c' {
   g4 g a8 a | a4 a b8 b |
   b4 b g8 g | g4 fis fis8 fis |
   b4 a8( g) fis b | b2 d8 d |
-  d4 e d8 c | c4 b
+  d4 e d8 c | c4( b)
   \bar "|."
 
 }
