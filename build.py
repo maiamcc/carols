@@ -14,6 +14,10 @@ TITLE = 'title'
 TOC_AS = 'toc_as'
 VERSION = 'version'  # hardcoded in utils, awkward
 
+# how much to scale an embedded pdf by (if you're tinkering with
+# pdf scaling/margins, see also: header.ly)
+PDF_SCALE_FACTOR = 1.28
+
 NULL_VERSION = (0, 0, 0)
 
 # We rely on a specific directory structure to work with the Dockerfile/Lilypond
@@ -181,7 +185,9 @@ class Document(pylatex.Document):
 
         add_song = UnsafeCommand('newcommand', '\song', options=2,
                                  extra_arguments=r'\invisiblesection{#1}'
-                                                 r'\includepdf[pages={1-},pagecommand=\thispagestyle{plain}]{#2}'
+                                                 r'\includepdf[pages={1-},noautoscale = true,'
+                                                 fr'scale={PDF_SCALE_FACTOR},'
+                                                 r'pagecommand=\thispagestyle{plain}]{#2}'
                                      )
         self.append(add_song)
 

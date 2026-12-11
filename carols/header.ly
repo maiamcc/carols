@@ -5,11 +5,21 @@
 \paper {
   ragged-last-bottom = ##t
   #(set-paper-size "half letter")
-  bottom-margin = 6\mm
-  left-margin = 6\mm
   top-margin = 6\mm
-  right-margin = 6\mm
+  bottom-margin = 6\mm
+
+  % these are set awkwardly low to play nice with pdf formatting--
+  % for single-carol exports, set back to 6/mm
+  left-margin = 3\mm
+  right-margin = 3\mm
+
   print-page-number = false
+
+  system-system-spacing =
+    #'((basic-distance . 14)
+       (minimum-distance . 10)
+       (padding . 4)
+       (stretchability . 80))
 }
 
 preamble = {
