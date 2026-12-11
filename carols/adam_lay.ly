@@ -39,7 +39,7 @@ sop = \context Voice = "sop" \relative c'' {
   d'4 d8 d cis d | a a a4. a8 | d4. fis8 e d | b2. |
   e8 e d d e4 | a, a4. b8 | cis4 d8 e fis4 | e2. | \break
 
-  d4 d cis8 b | a2 a4 | fis'4. fis8 e d | e2.
+  d4 d cis8 b | a2 a4 | fis'4. fis8 e d | e2. | \break
   e4. e8 fis d | e4 e e8 fis |
     g4.( fis8 d e | fis4. e8 cis) d | \break
     e4 fis d | b4.( a8 b d |

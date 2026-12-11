@@ -16,12 +16,12 @@ sopMusic = \relative c'' {
   b4 b b d |
   d4. c8 b2 |
   b4 a b d |
-  b4. a8 g2 |
+  b4. a8 g2 | \break
 
   b4 b b d |
   d4. c8 b2 |
   b4 a b d |
-  b4. a8 g2 |
+  b4. a8 g2 | \break
 
   \repeat volta 2 {
     d'2( e8[ d c b] |

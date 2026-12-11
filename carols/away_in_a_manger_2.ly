@@ -24,9 +24,9 @@ global= {
 sop = \context Voice = "sop" \relative c' {
   \voiceOne
   \partial 4 e4 |
-  a a a8( b) | c4 c c8( b) | a4 a g | e2 e8( g) |
-  a4 a g | e e e8( g) | a4 a g | e2 e4 |
-  a a a8( b) | c4 c c8( b) | c4 c d | e2 e8( d ) |
+  a a a8( b) | c4 c c8( b) | a4 a g | e2 e8( g) | \break
+  a4 a g | e e e8( g) | a4 a g | e2 e4 | \break
+  a a a8( b) | c4 c c8( b) | c4 c d | e2 e8( d ) | \break
   c4 c c8( b) | a4 a g | f f d | e2 \bar "|."
 }
 

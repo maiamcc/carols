@@ -19,13 +19,13 @@ global = {
 sopMusic = \relative c' {
   \partial 8 d8 |
   \time 9/8 g4 bes8 a4 c8 bes4 a8 |
-  \time 6/4 g4. a d,~ d4 \bar"" d8 |
+  \time 6/4 g4. a d,~ d4 \bar"" d8 | \break
 
   \time 9/8 g4 bes8 a4 c8 bes4 a8 |
-  \time 6/4 g4.~ g4 f8 g4.~ g4 \bar"" bes8 |
+  \time 6/4 g4.~ g4 f8 g4.~ g4 \bar"" bes8 | \break
 
   bes4 c8 bes4 a8 bes4 c8 d4 d8 |
-  \slurDotted c4.( bes) \slurSolid a4.~ a4 \bar"" bes8 |
+  \slurDotted c4.( bes) \slurSolid a4.~ a4 \bar"" bes8 | \break
 
   c4 bes8 a4 g8 a4. d, |
   g4.( bes8[ a bes] g4.~ g4) f8 |

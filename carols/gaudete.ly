@@ -125,7 +125,6 @@ wordsVerseD = \lyricmode {
 
     \layout {
       indent = 0\mm
-      betweensystemspace = 5\mm
     }
   }
 
