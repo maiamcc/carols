@@ -24,12 +24,14 @@ sopMusic = \relative c' {
   \slurDotted aes4 f ees8( ees) |
   f4 bes g |
   aes2^\markup\italic"Fine" \bar "||" \break
+
+  %  verse
   ees4 |
   aes aes aes |
-
   g2 g4 |
   aes g f |
-  ees2 bes'4 |
+  ees2 bes'4 | \break
+
   c bes aes |
   ees' ees, ees8 ees |
   f4 bes g |

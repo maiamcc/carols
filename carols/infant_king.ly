@@ -22,16 +22,24 @@ global= {
 sop = \context Voice = "sop" {
   \relative c' {
     \voiceOne
+    % Sing lullaby
     f8 g e f4. |
-    g8 a bes c4 d8 | c4 bes8 a8( g) a |
+    % Lullaby baby, now reclining
+    g8 a bes c4 d8 | c4 bes8 a8( g) a | \break
+    % Sing lullaby
     f g e f4. |
 
-    % Hush, do not wake...
-    bes8 a bes g4 c8 | b( c) d c4. |
-    c8 d e f4 c8 | d4 bes8 c4 a8 |
+    % Hush, do not wake the infant king
+    bes8 a bes g4 c8 | b( c) d c4. | \break
+    % Angels are watching, stars are shining
+    c8 d e f4 c8 | d4 bes8 c4 a8 | \break
+    % Over the place where
     c bes a g4 a8 |
-    \time 9/8 \break f( g) a g4. c,4. |
-    f ~ f8 g e f4. \bar".||"
+    % he is lying
+    \time 9/8 f( g) a g4. c,4. |
+    % Sing lullaby
+    f ~ f8 g e f4.
+    \bar "|."
   }
 }
 
@@ -47,7 +55,7 @@ alto=\context Voice = "alto"   {
     f8 f g f4 f8 | f4 g8 e4 f8 |
     g8 g f e4 e8 |
     \time 9/8 d4 e8 d4. c |
-    r c8 d c c4. \bar".||"
+    r c8 d c c4.
 
   }
 }
@@ -64,7 +72,8 @@ tenor = \context Voice = "tenor"   {
     c8 bes bes c4 c8 | bes4 d8 c4 c8 |
     c8 c c c4 a8 |
     \time 9/8 a4 a8 bes4. g |
-    s c8 bes g a4. \bar".||"
+    s c8 bes g a4.
+    \bar "|."
   }
 
 }
@@ -81,7 +90,7 @@ bass = \context Voice = "bass"   {
     a bes g a4 a8 | bes4 g8 a4 f8 |
     e e f c4 c8 |
     \time 9/8 d4 c8 bes4. e |
-    d\rest a8 bes c <<c4. f,4.>>  \bar".||"
+    d\rest a8 bes c <<c4. f,4.>>
   }
 }
 accomp=\chordmode {

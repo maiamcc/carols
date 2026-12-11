@@ -24,17 +24,17 @@ sopMusic = \relative c' {
   f2 f4 a2 bes4 |
   c2( d4 c2) c4 |
   f,2 f4 a2 bes4 |
-  c2( d4 c2.) |
+  c2( d4 c2.) | \break
 
   c2 d4 c2 bes4 |
   a2. f2 \parenthesize f4 |
   g2 g4 a2 g4 |
-  f2( g4 a2) a4 |
+  f2( g4 a2) a4 | \break
 
   c2 d4 c2 bes4 |
   a2. f2 f4 |
   g2 g4 a2 g4 |
-  f2( g4 a2.) |
+  f2( g4 a2.) | \break
 
   d,2 d4 e2 e4 |
   f2.( c'2.) |

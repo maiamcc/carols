@@ -21,17 +21,17 @@ sopMusic = \relative c' {
   \slurDotted g4( g) g |
   g( a) b |
   c b a |
-  \slurSolid b( d) d4 |
+  \slurSolid b( d) d4 | \break
 
   c4 a a |
   \slurDotted a( b) c |
   \slurSolid b8[ a] g[ a] b4 |
-  a2 c4 |
+  a2 c4 | \break
 
   b8[ a] g[ a] b[ c] |
   d2 \slurDotted d8\noBeam( c) |
   b4 g b |
-  a2 g8\noBeam a |
+  a2 g8\noBeam a | \break
 
   b2 a8\noBeam( b) |
   c2 b4 |

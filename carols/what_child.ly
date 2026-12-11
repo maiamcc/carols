@@ -61,7 +61,8 @@ sop = \context Voice = "sop" {
   a4 fis8 d8.( e16) fis8
   g8.( fis16) e8 dis8.( cis16) dis8
   e4. e \break
-                                %Refrain
+  
+  %Refrain
   d' d8.( cis16) b8
   a4 fis8 d8.( e16) fis8
   g4 e8 e8.( dis16) e8
