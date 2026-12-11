@@ -30,15 +30,15 @@ sopMusic = \relative c'' {
   b c b4 \slurDotted a8( a) |
   g2 \bar""\break
 
-  g4 |
+  g4 | % refrain
   g8 g g4 e'4 |
   \slurSolid d( b) g8 g |
   g g g4 e' |
   d2 \bar""\break
 
   d8( c) |
-  b8 a g g b b |
-  e,4 d4 g8( a) |
+  b8 a g4 b4 |
+  e,8 e d4 g8 a |
   b c b4 a |
   g2 \bar "|."
 
@@ -60,16 +60,16 @@ altoMusic = \relative c' {
   g8 g g4 \slurDotted fis8( fis) |
   g2
 
-  e4 |
+  e4 | % refrain
   d8 d d4 \slurSolid e8[ fis] |
   g2 e8 e |
   d d e4 g |
   g( fis)
 
   e8( fis) |
-  g fis g fis e d |
-  c4 d g |
-  g8 g g4 fis |
+  g fis g( fis) e( d) |
+  c c d4 g8 g |
+  g g g4 fis |
   d2 \bar "|."
 }
 altoWords = {
@@ -133,7 +133,7 @@ tenorMusic = \relative c' {
   d e d4 \slurDotted d8( c) |
   b2
 
-  c4 |
+  c4 | % refrain
   b8 c d4 c |
   \slurSolid b( d) b8 b |
   b b b4 c |
@@ -162,7 +162,7 @@ bassMusic = \relative c' {
   d d d4 \slurDotted d8( d) |
   g2
 
-  g4 |
+  g4 | % refrain
   g8 a b4 a4 |
   g2 e8 e |
   g g e4 c' |
@@ -176,16 +176,6 @@ bassMusic = \relative c' {
   g2 \bar "|."
 }
 bassWords = \lyricmode {
-  \set ignoreMelismata = ##t
-  _
-  _ _ _ _ _ _ _ _ _ _ _ _ _ _
-  _ _
-  _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-  _
-  _ _ _ _ _ _ _ _ _ _ _ _ _
-  \unset ignoreMelismata
-  The play -- ing of the mer -- ry or -- gan,
-  Sweet sing -- ing in the choir.
 }
 
 pianoRH = \relative c' {
