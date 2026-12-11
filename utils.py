@@ -43,7 +43,7 @@ def headers_from_ly(ly_body: str):
     extract as a dict of key/value pairs."""
     match = HEADER_REGEXP.search(ly_body)
     if not match:
-        raise Exception('whelp.')
+        raise Exception('No header block found')
     headers_str = match.group(1)
     headers = headers_block_to_dict(headers_str)
 
