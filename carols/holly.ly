@@ -30,10 +30,10 @@ sopMusic = \relative c'' {
   b c b4 \slurDotted a8( a) |
   g2 \bar""\break
 
-  g4 | % refrain
+  g8. g16 | % refrain
   g8 g g4 e'4 |
-  \slurSolid d( b) g8 g |
-  g g g4 e' |
+  \slurSolid d( b) g8. g16 |
+  g8 g g4 e' |
   d2 \bar""\break
 
   d8( c) |
@@ -60,10 +60,10 @@ altoMusic = \relative c' {
   g8 g g4 \slurDotted fis8( fis) |
   g2
 
-  e4 | % refrain
+  e8. e16 | % refrain
   d8 d d4 \slurSolid e8[ fis] |
-  g2 e8 e |
-  d d e4 g |
+  g2 e8. e16 |
+  d8 d e4 g |
   g( fis)
 
   e8( fis) |
@@ -83,8 +83,8 @@ altoWords = {
 
     \unset ignoreMelismata
   }
-  \lyricmode{
-    The ris -- ing of the sun __
+  \lyricmode{ % refrain
+    O, the ris -- ing of the sun __
     And the run -- ning of the deer,
     The play -- ing of the mer -- ry or -- gan,
     Sweet sing -- ing in the choir.
@@ -133,10 +133,10 @@ tenorMusic = \relative c' {
   d e d4 \slurDotted d8( c) |
   b2
 
-  c4 | % refrain
+  c8. c16 | % refrain
   b8 c d4 c |
-  \slurSolid b( d) b8 b |
-  b b b4 c |
+  \slurSolid b( d) b8. b16 |
+  b8 b b4 c |
   d2
 
   c8( d) |
@@ -162,10 +162,10 @@ bassMusic = \relative c' {
   d d d4 \slurDotted d8( d) |
   g2
 
-  g4 | % refrain
+  g8. g16 | % refrain
   g8 a b4 a4 |
-  g2 e8 e |
-  g g e4 c' |
+  g2 e8. e16 |
+  g8 g e4 c' |
   \slurSolid
   b( a)
 
