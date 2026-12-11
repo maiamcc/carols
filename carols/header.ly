@@ -16,9 +16,9 @@
   print-page-number = false
 
   system-system-spacing =
-    #'((basic-distance . 14)
-       (minimum-distance . 10)
-       (padding . 4)
+    #'((basic-distance . 12)
+       (minimum-distance . 8)
+       (padding . 1)
        (stretchability . 80))
 }
 
